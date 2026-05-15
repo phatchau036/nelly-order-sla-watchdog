@@ -1,0 +1,21 @@
+{
+  "name": "nelly-order-sla-watchdog",
+  "version": "0.1.0",
+  "description": "Privacy-safe TikTok Shop order SLA watchdog for small sellers.",
+  "type": "module",
+  "bin": {
+    "nelly-order-sla-watchdog": "./src/cli.js"
+  },
+  "scripts": {
+    "demo": "node src/cli.js data/sample-seller-snapshot.json exports/daily-summary.md",
+    "test": "node --test"
+  },
+  "keywords": [
+    "tiktok-shop",
+    "ecommerce",
+    "operations",
+    "sla",
+    "small-business"
+  ],
+  "license": "MIT"
+}
